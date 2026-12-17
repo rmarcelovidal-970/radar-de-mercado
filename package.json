@@ -1,0 +1,13 @@
+{
+  "name": "radar-de-mercado",
+  "private": true,
+  "version": "1.4.0",
+  "description": "Radar de Mercado desplegado en Cloudflare Workers con activos estáticos y API intermediaria",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.50.0"
+  }
+}
